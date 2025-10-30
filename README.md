@@ -1,0 +1,5 @@
+Restaurant Reservation System (RRS)
+
+The project consists of a web-based application for one restaurant to help manage tables for desserts. The user or customer can signup to create an account and login. They can then make a reservation by selecting their preferred date, time, and number of people. After that, the core application will automatically find an available table, process the booking, and simulate the payment process to confirm the reservation.
+
+The scope includes the authentication of users (for signup and login); a reservation system to manage the reservation booking which must allow users to create a reservation, view a reservation, or cancel a reservation; AND a backend logic flow of table availability. In addition, a simulated payment processor, and notification service will also be included. The project will not include a multi-restaurant option, a staff/admin option, syncing with actual payment processors, OR actually delivering any emails/SMS live; this will limit a small mission focused project.
